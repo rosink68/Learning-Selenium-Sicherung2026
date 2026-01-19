@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-02-13T09:34:34 MEZ" name="Default suite" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="41">
+    <groups>
+    </groups>
+    <test started-at="2025-02-13T09:34:34 MEZ" name="Default test" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="41">
+      <class name="msggroup.Learning_TestNG.TestNGBasics">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="setUp" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="launchBrowser" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="openWebPage()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="openWebPage" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWebPage -->
+        <test-method is-config="true" signature="login()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="login" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="checkPageTitle()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="checkPageTitle" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkPageTitle -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="logout" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="performSearch()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="performSearch" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performSearch -->
+        <test-method is-config="true" signature="login()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="login" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="logout" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="testCase3()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="testCase3" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase3 -->
+        <test-method is-config="true" signature="login()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="login" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="logout" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="closeBrowser" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="deleteAllCookies()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="deleteAllCookies" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAllCookies -->
+        <test-method is-config="true" signature="generateReport()[pri:0, instance:msggroup.Learning_TestNG.TestNGBasics@8f2ef19]" started-at="2025-02-13T09:34:34 MEZ" name="generateReport" finished-at="2025-02-13T09:34:34 MEZ" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateReport -->
+      </class> <!-- msggroup.Learning_TestNG.TestNGBasics -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
